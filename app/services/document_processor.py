@@ -1,6 +1,7 @@
 import os
 import requests
 import hashlib
+import asyncio
 from urllib.parse import urlparse
 from typing import List, Tuple
 from app.services.extract_service import PDFExtractor
@@ -58,6 +59,11 @@ class DocumentProcessor:
                     
                     # 7. Store in Pinecone
                     await self.vector_service.store_chunks(filtered_chunks, document_id)
+                    
+                    # 8. Wait for Pinecone to process and index the embeddings
+                    logger.info("Waiting 10 seconds for Pinecone to process and index embeddings...")
+                    await asyncio.sleep(10)
+                    logger.info("Pinecone processing delay completed")
                     
                     logger.info(f"Successfully processed document {document_id}")
                     

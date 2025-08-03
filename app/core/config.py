@@ -25,7 +25,9 @@ class Settings(BaseSettings):
     # Embedding Model Configuration
     EMBEDDING_MODEL: str = "BAAI/bge-large-en-v1.5"
     EMBEDDING_DIMENSION: int = 1024
-    EMBEDDING_DEVICE: str = "cpu"
+    EMBEDDING_DEVICE: str = "cpu"  # Options: cpu, cuda, mps, cuda:0, cuda:1, etc.
+    EMBEDDING_BATCH_SIZE: int = 32  # Batch size for embedding generation
+    EMBEDDING_MAX_LENGTH: int = 512  # Maximum sequence length for tokenization
     
     # Text Processing Configuration
     MAX_CHUNK_SIZE: int = 800
