@@ -1,0 +1,26 @@
+{
+  "timestamp": "2025-08-03T11:49:20.891651Z",
+  "endpoint": "/hackrx/run",
+  "method": "POST",
+  "client_ip": "43.242.123.62",
+  "api_key_preview": "78d7998b9f",
+  "headers": {
+    "content-type": "application/json",
+    "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36",
+    "authorization": "***REDACTED***"
+  },
+  "request_body": {
+    "documents": "https://hackrx.blob.core.windows.net/assets/hackrx_6/policies/ICIHLIP22012V012223.pdf?sv=2023-01-03&st=2025-07-30T06%3A46%3A49Z&se=2025-09-01T06%3A46%3A00Z&sr=c&sp=rl&sig=9szykRKdGYj0BVm1skP%2BX8N9%2FRENEn2k7MQPUp33jyQ%3D",
+    "questions": [
+      "What is the grace period for premium payment?",
+      "What is the waiting period for pre-existing diseases?"
+    ],
+    "question_count": 2
+  },
+  "metadata": {
+    "app_version": "1.0.0",
+    "log_version": "1.0",
+    "file_size_check": "ok",
+    "file_size_bytes": 937
+  }
+}

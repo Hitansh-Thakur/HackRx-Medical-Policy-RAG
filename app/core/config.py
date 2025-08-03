@@ -41,6 +41,11 @@ class Settings(BaseSettings):
     MAX_FILE_SIZE_MB: int = 50
     DOWNLOAD_TIMEOUT: int = 30
     
+    # Request Logging Configuration
+    REQUEST_LOGGING_ENABLED: bool = True
+    REQUEST_LOG_FOLDER: str = "requests"
+    REQUEST_LOG_MAX_SIZE_MB: int = 100  # Max size for individual request log files
+    
     # Application Settings
     APP_NAME: str = "HackRX Document Q&A"
     DEBUG: bool = False

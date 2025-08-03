@@ -1,0 +1,27 @@
+{
+  "timestamp": "2025-08-03T11:46:39.559811Z",
+  "endpoint": "/hackrx/run",
+  "method": "POST",
+  "client_ip": "192.168.1.100",
+  "api_key_preview": "hackrx-202",
+  "headers": {
+    "content-type": "application/json",
+    "user-agent": "HackRX-Test/1.0",
+    "authorization": "***REDACTED***"
+  },
+  "request_body": {
+    "documents": "https://example.com/sample.pdf",
+    "questions": [
+      "What is the coverage amount?",
+      "What are the exclusions?",
+      "How to file a claim?"
+    ],
+    "question_count": 3
+  },
+  "metadata": {
+    "app_version": "1.0.0",
+    "log_version": "1.0",
+    "file_size_check": "ok",
+    "file_size_bytes": 634
+  }
+}

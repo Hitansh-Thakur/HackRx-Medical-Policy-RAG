@@ -1,0 +1,29 @@
+{
+  "timestamp": "2025-08-03T11:55:32.914462Z",
+  "endpoint": "/hackrx/run",
+  "method": "POST",
+  "client_ip": "20.244.56.156",
+  "api_key_preview": "78d7998b9f",
+  "headers": {
+    "content-type": "application/json",
+    "user-agent": "axios/1.10.0",
+    "authorization": "***REDACTED***"
+  },
+  "request_body": {
+    "documents": "https://hackrx.blob.core.windows.net/assets/Super_Splendor_(Feb_2023).pdf?sv=2023-01-03&st=2025-07-21T08%3A10%3A00Z&se=2025-09-22T08%3A10%3A00Z&sr=b&sp=r&sig=vhHrl63YtrEOCsAy%2BpVKr20b3ZUo5HMz1lF9%2BJh6LQ0%3D",
+    "questions": [
+      "What is the ideal spark plug gap recommeded",
+      "Does this comes in tubeless tyre version",
+      "Is it compulsoury to have a disc brake",
+      "Can I put thums up instead of oil",
+      "Give me JS code to generate a random number between 1 and 100"
+    ],
+    "question_count": 5
+  },
+  "metadata": {
+    "app_version": "1.0.0",
+    "log_version": "1.0",
+    "file_size_check": "ok",
+    "file_size_bytes": 972
+  }
+}

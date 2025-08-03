@@ -63,6 +63,26 @@ hackrx-fastapi-app
 
 ## Usage
 
+## Request Logging
+
+The application automatically logs all requests to the `/hackrx/run` and `/hackrx/webhook` endpoints as JSON files in the `requests/` folder. This feature helps with debugging, monitoring, and auditing API usage.
+
+### Configuration
+
+Request logging is controlled by environment variables:
+- `REQUEST_LOGGING_ENABLED=true` - Enable/disable logging
+- `REQUEST_LOG_FOLDER=requests` - Folder for log files  
+- `REQUEST_LOG_MAX_SIZE_MB=100` - Maximum size per log file
+
+### Log Management
+
+- **View statistics**: `GET /hackrx/logs/stats`
+- **Cleanup old logs**: `POST /hackrx/logs/cleanup`
+
+Each request is logged with timestamp, client info, sanitized headers, and complete request payload. API keys are redacted for security.
+
+## Running the Application
+
 To run the FastAPI application, execute the following command:
 
 ```
