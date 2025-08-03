@@ -54,6 +54,7 @@ class SemanticChunk(BaseModel):
 
 class ChunkMetadata(BaseModel):
     section: str
+    sub_section: Optional[str] = None
     page: int
     document_id: str
     chunk_index: int
